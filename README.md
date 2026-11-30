@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/KINGTEJAS1018/LeetCode_Daily/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/KINGTEJAS1018/LeetCode_Daily/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1267-count-servers-that-communicate](https://github.com/KINGTEJAS1018/LeetCode_Daily/tree/master/1267-count-servers-that-communicate) |
+| [1357-apply-discount-every-n-orders](https://github.com/KINGTEJAS1018/LeetCode_Daily/tree/master/1357-apply-discount-every-n-orders) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/KINGTEJAS1018/LeetCode_Daily/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/KINGTEJAS1018/LeetCode_Daily/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/KINGTEJAS1018/LeetCode_Daily/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/KINGTEJAS1018/LeetCode_Daily/tree/master/1357-apply-discount-every-n-orders) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/KINGTEJAS1018/LeetCode_Daily/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/KINGTEJAS1018/LeetCode_Daily/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/KINGTEJAS1018/LeetCode_Daily/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -226,4 +228,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/KINGTEJAS1018/LeetCode_Daily/tree/master/3934-smallest-unique-subarray) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/KINGTEJAS1018/LeetCode_Daily/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
